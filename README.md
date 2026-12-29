@@ -24,10 +24,16 @@ tools you find useful so other finance teams can find them too.
 | [Month-End Close Checklist Automation](https://github.com/kabilanramachandran/month-end-close-checklist-automation) | Close completion by phase and owner, with overdue escalation |
 | [Bank Reconciliation Automation](https://github.com/kabilanramachandran/bank-reconciliation-automation) | Line-by-line matching with break ageing and escalation |
 | [Power BI Financial KPI Dashboard](https://github.com/kabilanramachandran/powerbi-financial-kpi-dashboard) | Revenue, profit, budget and units across 12 months |
+| [UAE VAT Return Reconciliation](https://github.com/kabilanramachandran/uae-vat-return-reconciliation) | Monthly output/input VAT tied to standard-rated, zero-rated and exempt sales |
+| [UAE Corporate Tax Estimator](https://github.com/kabilanramachandran/uae-corporate-tax-estimator) | Threshold-aware 0%/9% estimator with effective-rate reporting — planning tool, not filing advice |
+| [Power BI DAX Time-Intelligence Library](https://github.com/kabilanramachandran/powerbi-dax-time-intelligence-library) | Reusable DAX time-intelligence measures with a Python mirror proving the sample outputs |
+| [Multi-Entity Consolidation Model](https://github.com/kabilanramachandran/multi-entity-consolidation-model) | Consolidated trial balance across five sample entities with intercompany elimination |
 
 More across scenario planning, capex appraisal, pricing and margin, headcount
 cost forecasting, zero-based budgeting, Excel, SQL and Python analytics —
-with a 50-project finance library publishing in batches.
+the full 50-project finance library is now live, each project dashboard-first
+with clearly labelled sample data. Browse them all on the
+[project board](https://github.com/users/kabilanramachandran/projects/1).
 
 ## Toolbox
 
